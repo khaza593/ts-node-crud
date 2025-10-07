@@ -1,0 +1,21 @@
+import mongoose from 'mongoose';
+
+const EmployeeSchema = new mongoose.Schema({
+    name: {
+        type: String,
+        required: true
+    },
+    email: {
+        type: String,
+        required: true
+    },
+    phone: {
+        type: Number,
+        required: true
+    },
+}, {
+    timestamps: true
+});
+
+export const EmployeeModel = mongoose.model("Employee", EmployeeSchema);
+
